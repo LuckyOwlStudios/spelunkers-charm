@@ -129,6 +129,7 @@ public class ModCavePlacements {
         ));
 
         PlacementUtils.register(context, CLAY_PILE, holdergetter.getOrThrow(ModCaveFeatures.CLAY_PILE), List.of(
+                ConfigFilter.of("rocks"),
                 CountPlacement.of(UniformInt.of(8, 16)),
                 InSquarePlacement.spread(),
                 HeightRangePlacement.uniform(VerticalAnchor.absolute(0), VerticalAnchor.top()),
