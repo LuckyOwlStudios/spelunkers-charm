@@ -42,9 +42,11 @@ Work In Progress section is started.
 - With LambDynamicLights, the candle helmet no longer keeps glowing after rain or water puts its candle out. It lights up again when the candle relights.
 
 **Fixed:**
+- Clay piles no longer generate when the `rocks` option is turned off. The option's description now mentions clay piles too.
 - Putting a chest, hopper, furnace or TNT into a minecart now uses up the block. It used to be free.
 
 **Changed:**
+- New client option `customMinecartTexture` (on by default). Turn it off to get the vanilla minecart model and texture; the hanging lantern lamp is hidden then.
 - The locomotive has its own model and texture, with a lever on its side that tilts when you switch its direction, instead of a blast furnace placeholder.
 - The locomotive item has a new texture.
 - Spelunker's Charm now requires [Sable](https://modrinth.com/mod/sable) 2.0.6 or newer and NeoForge 21.1.228 or newer.

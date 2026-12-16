@@ -51,6 +51,7 @@ public class SpelunkersCharmConfig {
     public static ModConfigSpec.BooleanValue MINING_HELMET_BEAM;
     public static ModConfigSpec.DoubleValue MINING_HELMET_BEAM_OPACITY;
     public static ModConfigSpec.BooleanValue MINING_HELMET_SPOTLIGHT;
+    public static ModConfigSpec.BooleanValue CUSTOM_MINECART_TEXTURE;
     public static ModConfigSpec.IntValue MINING_HELMET_SPOTLIGHT_RANGE;
 
     static {
@@ -68,7 +69,7 @@ public class SpelunkersCharmConfig {
                 .define("tremors", true);
 
         ROCKS = COMMON_BUILDER
-                .comment("Whether small rock piles (stone, deepslate, dripstone and basalt rocks) generate around the world")
+                .comment("Whether small rock piles (stone, deepslate, dripstone and basalt rocks) and clay piles generate around the world")
                 .define("rocks", true);
 
         GEYSERS = COMMON_BUILDER
@@ -191,6 +192,9 @@ public class SpelunkersCharmConfig {
         MINING_HELMET_SPOTLIGHT_RANGE = CLIENT_BUILDER
                 .comment("How far the mining helmet's spotlight reaches, in blocks. Longer reaches re-light more of the world as you look around")
                 .defineInRange("miningHelmetSpotlightRange", 20, 8, 32);
+        CUSTOM_MINECART_TEXTURE = CLIENT_BUILDER
+                .comment("Use the mod's own minecart model and texture. Turn this off to get the vanilla minecart look (the hanging lantern lamp is hidden then)")
+                .define("customMinecartTexture", true);
         CLIENT_BUILDER.pop();
 
         CLIENT_CONFIG = CLIENT_BUILDER.build();
